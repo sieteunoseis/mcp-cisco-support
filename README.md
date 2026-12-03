@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![MCP](https://img.shields.io/badge/MCP-2026--07--28-green.svg)](https://modelcontextprotocol.io/specification/2026-07-28)
 [![Glama](https://img.shields.io/badge/Glama-MCP_Server-purple.svg)](https://glama.ai/mcp/servers/@sieteunoseis/mcp-cisco-support)
-[![Cisco Code Exchange](https://img.shields.io/badge/Cisco-Code_Exchange-00bceb.svg)](https://developer.cisco.com/codeexchange/github/repo/sieteunoseis/mcp-cisco-support)
+[![published](https://static.production.devnetcloud.com/codeexchange/assets/images/devnet-published.svg)](https://developer.cisco.com/codeexchange/github/repo/sieteunoseis/mcp-cisco-support)
 [![Docker](https://img.shields.io/badge/Docker-amd64%20%7C%20arm64-blue.svg?logo=docker)](https://ghcr.io/sieteunoseis/mcp-cisco-support)
 [![CI](https://img.shields.io/github/actions/workflow/status/sieteunoseis/mcp-cisco-support/ci.yml?label=CI)](https://github.com/sieteunoseis/mcp-cisco-support/actions)
 [![Skills](https://img.shields.io/badge/skills.sh-cisco--support--mcp-blue)](https://skills.sh/sieteunoseis/mcp-cisco-support)
